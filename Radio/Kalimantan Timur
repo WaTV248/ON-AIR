@@ -19,26 +19,26 @@ https://stream1.bskmedia.net/listen/samarinda/smr
 http://103.197.190.110:8020/mradio
 #EXTINF:0 group-title="Radio Domestik",Gembira Raya Jaya 104.3 FM Samarinda
 http://ns3.indonesiastreaming.com:8000/grj1043fm
+#EXTINF:0 group-title="Radio Domestik",Gema Nirwana 105.1 FM Samarinda
+https://audiostreamserver.indonesiastreaming.com/gemanirwanafm
 #EXTINF:0 group-title="Radio Domestik",Radio Islamic Center 107.3 FM Samarinda
 https://audiostreamserver.indonesiastreaming.com/islamic_center
-#EXTINF:0 group-title="Radio Domestik",
-
-#EXTINF:0 group-title="Radio Domestik",
-
-#EXTINF:0 group-title="Radio Domestik",
-
-#EXTINF:0 group-title="Radio Domestik",
-
-#EXTINF:0 group-title="Radio Domestik",
-
-#EXTINF:0 group-title="Radio Domestik",
-
-#EXTINF:0 group-title="Radio Domestik",
-
-#EXTINF:0 group-title="Radio Domestik",
-
-#EXTINF:0 group-title="Radio Domestik",
-
+#EXTINF:0 group-title="Radio Domestik",Onix Radio 88.7 FM Balikpapan
+https://pu.klikhost.com/proxy/onixradio/stream
+#EXTINF:0 group-title="Radio Domestik",IDC 89.5 FM Balikpapan
+https://i.klikhost.com/8824/;radio.mp3
+#EXTINF:0 group-title="Radio Domestik",KPFM 95.4 FM Balikpapan
+https://pu.klikhost.com/proxy/kpfmbpn/stream
+#EXTINF:0 group-title="Radio Domestik",Bapanda 96.2 FM Balikpapan
+https://stream1.bskmedia.net/listen/samarinda/bapandabpp
+#EXTINF:0 group-title="Radio Domestik",Smart 98.7 FM Balikpapan
+https://mediacp-sg1.arenastreaming.com:8010/stream
+#EXTINF:0 group-title="Radio Domestik",Voice 103.7 FM Balikpapan
+https://voice.faisal.id/stream
+#EXTINF:0 group-title="Radio Domestik",LPPL RPK Kukar 100.6 FM Tenggarong
+https://stream.kukarkab.go.id/listen.mp3
+#EXTINF:0 group-title="Radio Domestik",Radio Gema Bhayangkara 99.5 FM Bontang
+https://ssg.streamingmurah.com:8135/stream/;
 #EXTINF:0 group-title="Radio Domestik",
 
 #EXTINF:0 group-title="Radio Domestik",
