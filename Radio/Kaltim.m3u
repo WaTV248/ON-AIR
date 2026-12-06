@@ -2,7 +2,7 @@
 #EXTINF:0 group-title="Radio Domestik",RB Radio 87.7 FM Samarinda
 https://i.klikhost.com/8204/;radio.mp3
 #EXTINF:0 group-title="Radio Domestik",Radio Darussalam 89.3 FM Samarinda
-
+https://pu.klikhost.com/proxy/rdssamarinda/stream
 #EXTINF:0 group-title="Radio Domestik",Radio Delima 90.1 FM Samarinda
 https://stream1.bskmedia.net/listen/samarinda/delima
 #EXTINF:0 group-title="Radio Domestik",Suara Samarinda 91.7 FM Samarinda
@@ -35,12 +35,9 @@ https://stream1.bskmedia.net/listen/samarinda/bapandabpp
 https://mediacp-sg1.arenastreaming.com:8010/stream
 #EXTINF:0 group-title="Radio Domestik",Voice 103.7 FM Balikpapan
 https://voice.faisal.id/stream
-#EXTINF:0 group-title="Radio Domestik",LPPL RPK Kukar 100.6 FM Tenggarong
-https://stream.kukarkab.go.id/listen.mp3
+#EXTINF:0 group-title="Radio Domestik",Radio Benfica 95.3 FM Bontang
+https://stream1.bskmedia.net/listen/samarinda/benfica
 #EXTINF:0 group-title="Radio Domestik",Radio Gema Bhayangkara 99.5 FM Bontang
 https://ssg.streamingmurah.com:8135/stream/;
-#EXTINF:0 group-title="Radio Domestik",
-
-#EXTINF:0 group-title="Radio Domestik",
-
-#EXTINF:0 group-title="Radio Domestik",
+#EXTINF:0 group-title="Radio Domestik",LPPL RPK Kukar 100.6 FM Tenggarong
+https://stream.kukarkab.go.id/listen.mp3
